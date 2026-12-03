@@ -1,6 +1,6 @@
 # justvdstyle.github.io
 
-Support page, privacy policy and `app-ads.txt` for Viktor Dobrev's iPhone and iPad apps.
+Support page, privacy policy and `app-ads.txt` for the JVD Style apps.
 
 - https://justvdstyle.github.io/support.html
 - https://justvdstyle.github.io/privacy.html
